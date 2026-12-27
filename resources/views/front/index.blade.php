@@ -1,4 +1,4 @@
-<x-blog-layout>
+<x-blog-layout title="NDIS Disability Support" description="Explore personalised NDIS support from Pioneer Disability Services. Talk to our team about your daily routines, goals and support needs.">
     <!-- Hero Section -->
     <!-- <section class="w-full bg-white text-center py-16">
         <div class="max-w-7xl mx-auto px-4">
@@ -77,7 +77,7 @@
             align-items: center; 
             color: white;"
         class="banner-section">
-        <h1 style="font-size: 3rem; font-weight: bold; text-align: center;"></h1>
+
     </section>
 
     <!-- Card Section -->
@@ -93,13 +93,10 @@
     text-align: center;
     margin: auto; /* Centers the div on the screen */
 " class="responsive-section">
-    <!-- Removed Welcome heading as requested -->
-    <p style="margin-bottom: 16px; color: #555; text-align: justify;">
-        Pioneer Disability Services Pty Ltd is a newly registered NDIS provider, distinguished by our unique blend of expertise, commitment to innovation, and dedication to participant-centered care. Our team consists of seasoned professionals with extensive healthcare backgrounds, bringing a wealth of experience to the disability support sector.
-
-        We stand out for our personalized support services, which are tailored to the unique needs and aspirations of each individual, fostering higher participant satisfaction and outcomes. We are also devoted to continuous improvement, investing in staff training, technology and staying current with industry trends to ensure top-quality service delivery.
-
-        Ultimately, our success is measured by the positive impact we make on the lives of NDIS participants, empowering them to lead fulfilling and independent lives while making a meaningful difference in the community.
+    <h1 class="text-2xl font-bold mb-4">NDIS disability support</h1>
+    <p class="mb-4 text-gray-700">
+        As a registered NDIS provider, Pioneer Disability Services works with participants to plan support around their daily routines and personal goals.
+        Explore our services below or contact our team to discuss what you want to do more independently and where you need help.
     </p>
 
     <!-- Links Section -->
@@ -187,7 +184,7 @@
                 <img src="{{ $post->image }}" alt="{{ $post->title }}" class="w-full h-48 sm:h-56 md:h-64 object-cover">
                 <!-- Always visible overlay -->
                 <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
-                    <h1 class="text-white text-sm sm:text-base md:text-lg lg:text-xl font-bold text-center">{{ $post->category->name }}</h1>
+                    <h2 class="text-white text-sm sm:text-base md:text-lg lg:text-xl font-bold text-center">{{ $post->category->name }}</h2>
                 </div>
             </a>
         </article>

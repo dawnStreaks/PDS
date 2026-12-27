@@ -17,7 +17,7 @@ class BlogLayout extends Component
      *
      * @return void
      */
-    public function __construct($title = null)
+    public function __construct($title = null, public ?string $description = null)
     {
         $this->title = $title;
     }

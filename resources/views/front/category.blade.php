@@ -1,4 +1,4 @@
-<x-blog-layout title="{{ $category_name }}">
+<x-blog-layout :title="$category_name" :description="$posts->first()?->content">
     <style>
         .uniform-content * { font-family: 'Karla', sans-serif !important; box-sizing: border-box !important; }
         .uniform-content div { font-size: 14px !important; line-height: 1.5 !important; color: #1f2937 !important; }
@@ -36,12 +36,13 @@
     
     <section class="w-full bg-gray-50 py-6 md:py-12">
         <div class="max-w-[900px] mx-auto px-2 sm:px-4 category-container">
+            <h1 class="text-3xl font-bold text-center mb-6">{{ $category_name }}</h1>
             @forelse ($posts as $post)
                 <article class="bg-white shadow-lg rounded-lg overflow-hidden border-2 border-blue-600 mb-4 md:mb-8">
                     <div class="relative">
                         <img src="{{ $post->image }}" alt="{{ $post->category->name }}" class="w-full h-auto object-cover" style="min-height: 450px; max-height: 600px;">
                         <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
-                            <h1 class="text-white text-lg sm:text-xl md:text-2xl font-bold text-center px-2 sm:px-4">{{ $post->category->name }}</h1>
+                            <h2 class="text-white text-lg sm:text-xl md:text-2xl font-bold text-center px-2 sm:px-4"><a href="{{ route('post.show', $post->slug) }}">{{ $post->title }}</a></h2>
                         </div>
                     </div>
                     <div class="p-4 sm:p-6 md:p-8">

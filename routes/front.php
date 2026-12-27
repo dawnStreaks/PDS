@@ -11,6 +11,7 @@ use App\Http\Controllers\Front\PageController as FrontPageController;
 use App\Http\Controllers\Front\TagController as FrontTagController;
 
 // FrontEnd Routes [Public routes]
+Route::get("/sitemap.xml", App\Http\Controllers\Front\SitemapController::class)->name("sitemap");
 Route::get('/', [HomeController::class, 'index'])->name('webhome'); 
 Route::post('/post/comment/{post}', [CommentController::class,'makeComment'])->name('post.comment');
 Route::resource('/comment', CommentController::class, ['only' => ['destroy']]);

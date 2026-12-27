@@ -1,9 +1,9 @@
-<<x-blog-layout>
+<x-blog-layout title="About Us" description="Meet Pioneer Disability Services and learn how our team works with NDIS participants to support their choices and independence.">
     <!-- Hero Section -->
     <section class="w-full bg-white text-center py-16">
         <div class="max-w-7xl mx-auto px-4">
             <h1 class="text-5xl font-extrabold text-gray-800 mb-6">
-Who We are?            </h1>
+About Pioneer Disability Services            </h1>
 
 <a href="{{ route('contact.index') }}" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition-all mr-2 mb-2">
             Contact Us
@@ -18,9 +18,9 @@ Who We are?            </h1>
     <section class="bg-cover bg-center h-96" style="background-image: url('{{ asset('/import/assets/aboutUsBanner.jpg') }}');background-size: cover; 
             background-position: center; 
             width: 100%; 
-            height: 600px;">">
+            height: 600px;">
         <div class="h-full w-full bg-opacity-50 bg-black flex items-center justify-center">
-            <h1 class="text-white text-5xl font-bold">PDS Empowering Participants</h1>
+            <h2 class="text-white text-5xl font-bold">PDS Empowering Participants</h2>
         </div>
     </section>
 

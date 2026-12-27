@@ -1,4 +1,4 @@
-<x-blog-layout>
+<x-blog-layout title="Contact Us" description="Contact Pioneer Disability Services about NDIS support. Find our phone number, email and postal address or send an enquiry online.">
     <!-- Hero Section -->
     <section class="w-full bg-white text-center py-8 sm:py-12 md:py-16">
         <div class="max-w-7xl mx-auto px-2 sm:px-4">

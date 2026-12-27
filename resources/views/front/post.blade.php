@@ -1,4 +1,4 @@
-<x-blog-layout title="{{ $post_title }}">
+<x-blog-layout :title="$post_title" :description="$post->content">
 
     <!-- Main Section -->
     <section class="w-full flex flex-col items-center px-3">
@@ -16,7 +16,7 @@
                 </a>
                 
                 <!-- Post Content -->
-                <div class="text-lg font-bold pb-4">{{ $post->title }}</div>
+                <h1 class="text-lg font-bold pb-4">{{ $post->title }}</h1>
                 {!! $post->content !!}
             </div>
         </article>
